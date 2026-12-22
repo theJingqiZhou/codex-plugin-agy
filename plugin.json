@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codex",
+  "displayName": "Codex",
+  "version": "3.0.0",
+  "description": "Use the local Codex CLI as MCP tools (codex, codex-reply), bridging the removed `codex mcp-server` interface onto `codex app-server`.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use the codex tool to review my uncommitted changes (read-only)",
+    "Ask Codex to investigate and fix this failing test",
+    "Continue the last Codex thread with codex-reply"
+  ],
+  "author": {
+    "name": "theJingqiZhou",
+    "url": "https://github.com/theJingqiZhou"
+  },
+  "homepage": "https://github.com/theJingqiZhou/codex-plugin-agy#readme",
+  "repository": "https://github.com/theJingqiZhou/codex-plugin-agy",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "openai", "mcp", "app-server", "code-review", "agents"]
+}
