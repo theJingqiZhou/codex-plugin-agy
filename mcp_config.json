@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codex-appserver": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/scripts/mcp/codex-appserver-mcp.mjs"]
+    }
+  }
+}
