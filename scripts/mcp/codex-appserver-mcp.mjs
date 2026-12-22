@@ -227,8 +227,10 @@ async function callCodexReply(a) {
 
 // ---------------- MCP stdio server ----------------
 const write = (obj) => process.stdout.write(JSON.stringify({ jsonrpc: "2.0", ...obj }) + "\n");
+// Some MCP clients (including Antigravity) surface only text content, so the
+// threadId is also appended to the text block; structuredContent stays exact.
 const toolResult = (r) => ({
-  content: [{ type: "text", text: r.content }],
+  content: [{ type: "text", text: `${r.content}\n\n[threadId: ${r.threadId}]` }],
   structuredContent: { threadId: r.threadId, content: r.content },
   isError: !!r.isError
 });
